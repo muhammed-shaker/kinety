@@ -1,0 +1,49 @@
+{
+  "name": "kinety",
+  "version": "0.1.0",
+  "description": "Lightweight animation primitives for Remotion — FadeIn, Spin, Pop, and more.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "remotion",
+    "animation",
+    "motion-graphics",
+    "video",
+    "react"
+  ],
+  "author": "Mohammed Chaker",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/muhammed-shaker/kinety.git"
+  },
+  "homepage": "https://github.com/muhammed-shaker/kinety#readme",
+  "peerDependencies": {
+    "react": ">=18",
+    "remotion": ">=4"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0",
+    "remotion": "^4.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.5.0"
+  }
+}
