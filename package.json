@@ -1,6 +1,6 @@
 {
   "name": "kinety",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Lightweight animation primitives for Remotion — FadeIn, Spin, Pop, and more.",
   "type": "module",
   "main": "./dist/index.cjs",
